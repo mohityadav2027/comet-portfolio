@@ -28,15 +28,8 @@ if(window.claude?.use){pdf.hidden=true;window.claude.use('downloads').then(dl=>{
  pdf.addEventListener('click',async e=>{e.preventDefault();try{await dl.save({filename:v.name,data:await(await fetch(v.pdf)).blob()});}
   catch(err){if(err?.code==='declined')return;pdf.textContent='Download failed';setTimeout(()=>pdf.textContent='Download PDF',2500);}});}).catch(()=>{});}
 
-document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{const t=b.textContent;try{await navigator.clipboard.writeText(b.dataset.copy);b.textContent='Copied';}catch(e){b.textContent='Select it above';}setTimeout(()=>b.textContent=t,2000);}));
 
-// Hero: slow diagonal streaks, drawn only while the hero is on screen
-const cv=document.querySelector('.streaks'),g=cv.getContext('2d');let W,H,lines=[],seen=true,last=0;
-const draw=dt=>{g.clearRect(0,0,W,H);for(const l of lines){l.x+=l.s*dt*.06;l.y+=l.s*dt*.03;if(l.x>W+200||l.y>H+100){l.x=-200-Math.random()*W*.3;l.y=Math.random()*H*.8-100;}
- const f=g.createLinearGradient(l.x,l.y,l.x+l.n,l.y+l.n*.5);f.addColorStop(0,'rgba(250,241,238,0)');f.addColorStop(1,`rgba(250,241,238,${l.a})`);g.strokeStyle=f;g.lineWidth=1.2;g.beginPath();g.moveTo(l.x,l.y);g.lineTo(l.x+l.n,l.y+l.n*.5);g.stroke();}};
-const size=()=>{const d=Math.min(devicePixelRatio||1,2);W=cv.clientWidth;H=cv.clientHeight;cv.width=W*d;cv.height=H*d;g.setTransform(d,0,0,d,0,0);
- lines=Array.from({length:Math.round(W/34)},()=>({x:Math.random()*W*1.4-W*.2,y:Math.random()*H,n:60+Math.random()*200,s:.3+Math.random(),a:.05+Math.random()*.2}));draw(0);};
-const tick=t=>{if(!seen||still.matches){last=0;return;}draw(last?Math.min(50,t-last):0);last=t;requestAnimationFrame(tick);};
-size();addEventListener('resize',size);
-new IntersectionObserver(([e])=>{seen=e.isIntersecting;if(seen){last=0;requestAnimationFrame(tick);}}).observe(cv);
+// A link to something inside a closed panel opens that panel first
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a||a.hash.length<2)return;
+ const t=document.getElementById(a.hash.slice(1)),p=t&&t.closest('.xp');if(p&&p.hidden)tiles.find(x=>x.getAttribute('aria-controls')===p.id)?.click();},true);
 }

@@ -1,156 +1,261 @@
 <!doctype html>
 <html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mohit Yadav × Comet</title>
-<meta name="claude:search" content="A one-page job portfolio for Mohit Yadav, made for the sneaker brand Comet. It covers work experience, One Day Challenges, projects and college societies, with competitions, photography, sport and skills behind buttons. Dark page with a large name, a portrait and orange and yellow blocks. Also: resume site, personal website, CV.">
-<meta name="description" content="Mohit Yadav, marketing and sales. Work experience, projects and a North India plan for Comet.">
+<meta name="description" content="Mohit Yadav's marketing and sales portfolio, made for Comet: D2C brand building, sneaker drops, store launches, creatives and sales.">
 <meta name="theme-color" content="#05070c">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800;900&family=Caveat:wght@700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&display=swap">
-<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Caveat:wght@500;700&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Space+Mono:wght@700&display=swap">
+<link rel="stylesheet" href="comet.css"><link rel="stylesheet" href="holo.css"><link rel="stylesheet" href="future.css"><link rel="stylesheet" href="glow.css"><link rel="stylesheet" href="pins.css">
+<link rel="stylesheet" href="short.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="nav">
- <a class="mark" href="#top">Mohit Yadav</a>
- <nav aria-label="Main"><a href="#work">Work</a><a href="#odc">One Day Challenges</a><a href="#projects">Projects</a><a href="#college">College</a><a href="#more">More</a></nav>
- <button type="button" class="btn small" data-view="resume">Resume</button>
+ <a class="mark" href="#top" aria-label="Mohit Yadav, back to top"><b>my.</b><span>Mohit Yadav</span></a>
+ <nav aria-label="Main"><a href="#work">Work</a><a href="#odc">One Day Challenges</a><a href="#projects">Projects</a><a href="#college">College</a><a href="#more">More</a><a href="#resume" data-view="resume">Resume</a></nav>
+ <a class="nav-plan" href="#holo"><i aria-hidden="true"></i>Growth plan</a>
+ <a class="nav-cta" href="#contact">Get in touch</a>
 </header>
 
-<svg width="0" height="0" class="defs" aria-hidden="true"><symbol id="man" viewBox="0 0 20 44"><circle cx="10" cy="8" r="7.5"/><path d="M0 44V28a10 10 0 0 1 20 0v16z"/></symbol></svg>
+<!-- Scroll progress: a falling comet whose tail and head fill as you scroll; click it to go back to the top -->
+<a class="stick8" href="#top" aria-label="Back to top"><svg viewBox="0 0 60 124" aria-hidden="true">
+ <defs><clipPath id="poleClip"><rect class="pole-clip" x="0" y="0" width="60" height="0"/></clipPath></defs>
+ <g class="s8-track"><path class="s8-ring" d="M30 84a18 18 0 1 1 0 36a18 18 0 1 1 0-36"/><path class="s8-pole" d="M27 4h6l13 78H14z"/></g>
+ <g class="s8-fill"><path class="s8-ring" pathLength="1" d="M30 84a18 18 0 1 1 0 36a18 18 0 1 1 0-36"/><path class="s8-pole" d="M27 4h6l13 78H14z" clip-path="url(#poleClip)"/></g>
+</svg><span class="s8-pct">0%</span></a>
+
+<!-- Telemetry HUD: pace from your scroll speed, a heart rate that follows it, the lap (section) and the distance down the page -->
+<div class="hud" aria-hidden="true"><i class="hud-c tl"></i><i class="hud-c tr"></i><i class="hud-c bl"></i><i class="hud-c br"></i>
+ <div class="hud-strip"><span>Pace <b data-t="pace">00.0</b> km/h</span><svg class="hud-ecg" viewBox="0 0 10 34"><path pathLength="100" d="M5 0v12l-4 2 8 4-6 3 2 2v11"/></svg><span>BPM <b data-t="bpm">072</b></span><span>Lap <b data-t="lap">01</b>/<b data-t="laps">10</b></span><span>Dist <b data-t="dist">000</b>%</span></div>
+</div>
+
+<!-- A sneaker, drawn once and reused -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs><symbol id="shoe" viewBox="0 0 300 150">
+ <path d="M10 112c0 14 10 22 26 22h232c14 0 22-8 22-20v-10H10z" fill="#f2ded7"/>
+ <path d="M24 129h248" stroke="#c8a99f" stroke-width="3" stroke-dasharray="10 8" stroke-linecap="round"/>
+ <path d="M10 97h280v13H10z" fill="#faf1ee"/>
+ <path d="M12 100c0-20 14-32 40-36l64-8c26-22 52-34 80-34l22 4c6 16 18 30 40 38 20 8 30 20 30 36z" fill="#e0571f"/>
+ <path d="M12 100c0-20 14-32 40-36l20-2c-8 10-10 24-8 38z" fill="#8f3612"/>
+ <path d="M262 62c14 6 24 18 26 38h-20c0-14-2-26-6-38z" fill="#8f3612"/>
+ <path d="M198 26c14 16 34 26 58 32" fill="none" stroke="#faf1ee" stroke-width="5" stroke-linecap="round"/>
+ <path d="M92 94c42-6 92-22 132-46" fill="none" stroke="#faf1ee" stroke-width="7" stroke-linecap="round"/>
+ <g stroke="#fff" stroke-width="4" stroke-linecap="round"><path d="M126 60l20-10M140 64l20-12M146 46l18-10M158 54l20-12M166 36l16-9"/></g>
+ <path d="M20 92c4-12 16-20 34-22" fill="none" stroke="#ffffff66" stroke-width="2" stroke-dasharray="4 4"/>
+</symbol></defs></svg>
+
 <main id="main">
-<section class="hero" id="top">
+<!-- HERO → ABOUT: on scroll the portrait closes into a card, the name splits apart and the story fills both sides -->
+<div class="scene" id="top">
+<div class="stage">
+<section class="hero" aria-label="Introduction">
  <canvas class="streaks" aria-hidden="true"></canvas>
- <h1>Mohit Yadav</h1>
- <div class="hero-photo">
-  <svg viewBox="0 0 768 930" preserveAspectRatio="none" aria-hidden="true"><g transform="rotate(-16 384 520)"><path class="o-line" d="M24 520A360 150 0 1 1 744 520A360 150 0 1 1 24 520"/><path class="o-run" pathLength="100" d="M24 520A360 150 0 1 1 744 520A360 150 0 1 1 24 520"/></g></svg>
-  <svg class="rider" viewBox="0 0 300 150" aria-hidden="true"><path class="tail" d="M-150 74 60 60v52zM-90 112 40 100v24z"/><path d="M10 112c0 14 10 22 26 22h232c14 0 22-8 22-20v-10H10z" fill="#f2ded7"/><path d="M10 97h280v13H10z" fill="#faf1ee"/><path d="M12 100c0-20 14-32 40-36l64-8c26-22 52-34 80-34l22 4c6 16 18 30 40 38 20 8 30 20 30 36z" fill="#ff692f"/><path d="M12 100c0-20 14-32 40-36l20-2c-8 10-10 24-8 38zM262 62c14 6 24 18 26 38h-20c0-14-2-26-6-38z" fill="#a83c10"/><path d="M198 26c14 16 34 26 58 32M92 94c42-6 92-22 132-46" fill="none" stroke="#faf1ee" stroke-width="7" stroke-linecap="round"/><path d="M126 60l20-10M140 64l20-12M146 46l18-10M158 54l20-12M166 36l16-9" stroke="#fff" stroke-width="4" stroke-linecap="round"/></svg>
-  <img src="assets/mohit-hero-cut.webp" alt="Mohit Yadav in a black suit, arms crossed, smiling" width="768" height="930">
+ <p class="made-for"><i></i> A portfolio made for <b>Comet</b></p>
+ <h1 class="hero-name"><span class="nm nm-l">MOHIT</span> <span class="nm nm-r">YADAV</span></h1>
+ <div class="portrait-wrap">
+ <div class="ph-fx" aria-hidden="true"><i class="ph-halo"></i>
+  <svg class="ph-eight ph-orbit" viewBox="0 0 768 930" preserveAspectRatio="none"><g transform="rotate(-16 384 520)"><path class="e8-glow" d="M24 520A360 150 0 1 1 744 520A360 150 0 1 1 24 520"/><path class="e8-dash" d="M4 520A380 172 0 1 1 764 520A380 172 0 1 1 4 520"/><path class="e8-line" d="M24 520A360 150 0 1 1 744 520A360 150 0 1 1 24 520"/><path class="e8-run" pathLength="100" d="M24 520A360 150 0 1 1 744 520A360 150 0 1 1 24 520"/><path class="e8-run r2" pathLength="100" d="M24 520A360 150 0 1 1 744 520A360 150 0 1 1 24 520"/></g></svg>
+  <svg class="ph-ring" viewBox="0 0 200 200"><circle cx="100" cy="100" r="97" stroke="#ffd85c88" stroke-width="3" stroke-dasharray="1 6"/><circle cx="100" cy="100" r="90" stroke="#ffe68caa" stroke-width="1" stroke-dasharray="46 18 4 18"/><path d="M100 0v8M100 192v8M0 100h8M192 100h8" stroke="#faf1ee" stroke-width="2"/></svg>
+  <i class="ph-rise" style="--x:30%;--d:5.2s;--dl:-1s"></i><i class="ph-rise" style="--x:38%;--d:6.4s;--dl:-3.2s"></i><i class="ph-rise" style="--x:46%;--d:4.8s;--dl:-0.6s"></i><i class="ph-rise" style="--x:55%;--d:7s;--dl:-4.1s"></i><i class="ph-rise" style="--x:63%;--d:5.6s;--dl:-2.2s"></i><i class="ph-rise" style="--x:71%;--d:6.2s;--dl:-0.3s"></i><i class="ph-rise" style="--x:79%;--d:4.6s;--dl:-3.6s"></i><i class="ph-rise" style="--x:86%;--d:6.8s;--dl:-1.7s"></i><i class="ph-rise" style="--x:42%;--d:5.9s;--dl:-5s"></i><i class="ph-rise" style="--x:67%;--d:5s;--dl:-4.6s"></i></div>
+ <div class="portrait" role="img" aria-label="Mohit Yadav in a black suit, arms crossed, smiling"></div>
+ <i class="ph-scan" aria-hidden="true"></i><i class="ph-glitch" aria-hidden="true"></i>
+ <p class="ph-tags" aria-hidden="true"><span>Scan · <b>complete</b></span><span>Subject · <b>Mohit Yadav</b></span><span>Field · <b>Marketing × Sales</b></span><span class="ok">Status · <b>Ready for Comet</b><i></i></span></p>
+ <div class="portrait-card" aria-hidden="true"></div>
+ <span class="hover-hint" aria-hidden="true">hover me ✦</span>
+ <div class="notes">
+  <button class="note n-eyes" type="button" aria-expanded="false"><small>Eyes</small><span class="hand">I read the customer first</span><em>Every plan starts with surveys and interviews, not guesses.</em>
+   <svg class="arrow" viewBox="0 0 170 70" aria-hidden="true"><path d="M4 30C52 6 112 6 160 36"/><path d="M146 26l15 11-17 5"/></svg></button>
+  <button class="note n-head" type="button" aria-expanded="false"><small>Head</small><span class="hand">I do the maths before I spend</span><em>Top-down and bottom-up market sizing before any budget moves.</em>
+   <svg class="arrow" viewBox="0 0 170 70" aria-hidden="true"><path d="M166 40C120 10 58 6 10 26"/><path d="M24 14L9 27l17 6"/></svg></button>
+  <button class="note n-heart" type="button" aria-expanded="false"><small>Heart</small><span class="hand">Sport is the business I want</span><em>Fans, gear and game days: the business I want to build in.</em>
+   <svg class="arrow" viewBox="0 0 170 70" aria-hidden="true"><path d="M166 26C122 48 66 52 12 40"/><path d="M27 31L11 40l15 10"/></svg></button>
+  <button class="note n-hands" type="button" aria-expanded="false"><small>Hands</small><span class="hand">I shoot the creative myself</span><em>Product photos, ad creatives and brand looks, by me.</em>
+   <svg class="arrow" viewBox="0 0 170 70" aria-hidden="true"><path d="M166 50C118 56 60 40 12 14"/><path d="M14 30L10 12l18 2"/></svg></button>
  </div>
- <div class="hero-text">
-  <p>Marketing and sales. I’ve sold to businesses, run marketing for a small D2C brand, and shot its product photos myself.</p>
-  <div class="row"><a class="btn hot" href="#comet-plan">My plan for Comet</a><a class="btn line" href="#contact">Contact</a></div>
  </div>
- <ul class="hero-list">
-  <li><a href="#work"><b>Last job</b>B2B sales, Spectrum Engineering</a></li>
-  <li><a href="#odc"><b>Live briefs</b>Nivia and Pepperfry</a></li>
-  <li><a href="#projects"><b>Built</b>Retro Adda, a toy brand</a></li>
-  <li><a href="#college"><b>Studying</b>PGP Sports Management, Masters’ Union</a></li>
- </ul>
+ <div class="hero-intro">
+  <p class="role"><b>Marketing &amp; sales</b> · PGP Sports Management, Masters’ Union · Gurugram</p>
+  <p class="pitch">Marketing and sales. I’ve sold to businesses, run marketing for a small D2C brand, and shot its product photos myself.</p>
+  <div class="hero-ctas"><a class="btn solid plan-btn" href="#holo">My North India plan for Comet <span aria-hidden="true">↓</span></a><a class="btn ghost" href="#work">View work <span aria-hidden="true">↓</span></a></div>
+ </div>
+ <span class="scroll-hint" aria-hidden="true"></span>
+</section>
+<div class="about-side about-l" id="about">
+ <h2 class="started ab">I started at a pop-up stall in Cyber Hub.</h2>
+ <figure class="polaroid ab"><img src="assets/retro-adda-team.jpg" alt="The Retro Adda team at our stall in Cyber Hub, Gurugram" loading="lazy"><figcaption>our Cyber Hub stall ✦</figcaption></figure>
+</div>
+<div class="about-side about-r">
+ <h2 class="now ab">Now I want to build <em>sneaker‑culture</em> brands.</h2>
+ <p class="ab">I’m studying Sports Management at Masters’ Union, after a year in B2B sales.</p>
+ <a class="text-link ab" href="#for-comet">What I’d bring to Comet ↗</a>
+</div>
+</div>
+</div>
+
+
+<!-- WORK EXPERIENCE -->
+<section class="work" id="work" aria-labelledby="work-title">
+ <h2 id="work-title" class="sec-h split-in">Work experience<span class="dot">.</span></h2>
+ <div class="panels"><article class="panel p-pink p-deal">
+   <div class="deal-fx" aria-hidden="true"><i class="df-grid"></i><i class="df-glow"></i></div>
+   <div class="panel-copy">
+    <p class="kicker">SALES &amp; MARKETING EXECUTIVE · APR 2025 TO MAY 2026</p>
+    <h3>Spectrum Engineering Tech</h3>
+    <p>I took deals from first contact to signing, including L1/L2/L3 tenders, and stayed on the follow-ups.</p>
+    <div class="stats"><div><b data-count="20" data-pre="₹" data-post="L+">₹20L+</b><small>in B2B deals</small></div></div>
+   </div>
+   <div class="panel-art art-deal" aria-hidden="true">
+    <ol class="pipe"><li><i>1</i>Referral</li><li><i>2</i>Proposal</li><li><i>3</i>Tender L1·L2·L3</li><li><i>✓</i>Signed</li><span class="pipe-dot"></span></ol>
+    <div class="contract">
+     <p class="c-head">B2B SUPPLY AGREEMENT</p>
+     <span class="c-ln" style="--w:92%"></span><span class="c-ln" style="--w:74%"></span><span class="c-ln" style="--w:86%"></span><span class="c-ln" style="--w:58%"></span>
+     <p class="c-sub">SCOPE &amp; TERMS</p><span class="c-ln" style="--w:88%"></span><span class="c-ln" style="--w:66%"></span>
+     <p class="c-chips"><span>Proposal ✓</span><span>Tender L1 ✓</span><span>Follow-up</span></p>
+     <div class="c-sign"><svg viewBox="0 0 220 60"><path class="sig" d="M6 42c12-26 22-32 26-12s-8 22 4 8 18-30 22-10 4 16 14 4 14-20 22-8 6 12 18 2 20-14 30-6 14 8 48-4"/></svg><small>Client signature</small></div>
+     <span class="stamp">DEAL<b>CLOSED</b></span>
+    </div>
+    <div class="deal-side">
+     <div class="tally"><b><span data-count="4">4</span>/4</b><small>companies converted</small><div class="tdots"><i></i><i></i><i></i><i></i></div></div>
+     <div class="bars"><div class="bar-wrap"><i style="--h:80%"><em>Before</em></i><i class="up" style="--h:100%"><em>After</em></i></div><small><b>+25%</b> revenue growth</small></div>
+     <div class="dring"><svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="32" class="r-bg"/><circle cx="40" cy="40" r="32" class="r-fg" pathLength="100"/></svg><b>30%</b><small>retention lift</small></div>
+    </div>
+    <span class="coin" style="--x:12%;--d:2.6s">₹</span><span class="coin" style="--x:46%;--d:2.9s">₹</span><span class="coin" style="--x:78%;--d:3.2s">₹</span>
+   </div>
+   <div class="deal-ticker" aria-hidden="true"><div class="dt-track"><span>Referral in</span><span>Proposal sent</span><span>Tender L1 cleared</span><span>L2 cleared</span><span>L3 cleared</span><span>Contract signed ✓</span><span>Follow-up booked</span><span>Repeat order ↻</span><span>Referral in</span><span>Proposal sent</span><span>Tender L1 cleared</span><span>L2 cleared</span><span>L3 cleared</span><span>Contract signed ✓</span><span>Follow-up booked</span><span>Repeat order ↻</span></div></div>
+  </article></div>
+</section>
+<section class="exp" aria-label="Internships"><ol class="exp-list">
+  <li class="reveal"><i class="exp-node" aria-hidden="true"></i><span>Jun — Jul 2023</span><b>HR Intern</b><p>Orikam · Gurugram</p><small>Hired 10+ sales staff · 100+ outreach calls</small></li>
+  <li class="reveal"><i class="exp-node" aria-hidden="true"></i><span>Sep — Nov 2022</span><b>Intern, Event Manager</b><p>Chief Minister’s Office · New Delhi</p><small>4 NGO partners · ₹1L+ in education funding · social &amp; digital promotion</small></li>
+ </ol></section>
+
+<!-- ONE DAY CHALLENGES -->
+<section class="odc" id="odc" aria-labelledby="odc-title">
+ <h2 id="odc-title" class="sec-h split-in">One Day Challenges<span class="dot">.</span></h2>
+ <p class="sec-p">Real company briefs, solved as a team in one day.</p>
+ <div class="panels duo"><article class="panel p-blue">
+   <div class="panel-copy">
+    
+    <h3>Nivia</h3>
+    <p><b>Brief:</b> launch the new India football jersey. <b>We made</b> the go-to-market strategy.</p>
+    <p class="rank">Top 8</p>
+   </div>
+   <div class="panel-art art-jersey"><i class="jz-ring" aria-hidden="true"></i><i class="jz-ring r2" aria-hidden="true"></i><figure class="jz-card"><img src="assets/nivia-india-jersey.jpg" alt="Nivia India football jersey: blue, with orange shoulders and the AIFF crest" width="730" height="763" loading="lazy"><figcaption><small>Product image: Nivia</small></figcaption></figure><span class="sticker">NEW LAUNCH</span></div>
+  </article><article class="panel p-orange">
+   <div class="panel-copy">
+    
+    <h3>Pepperfry</h3>
+    <p><b>Brief:</b> find where the buying experience falls behind other furniture stores in Delhi NCR. <b>We made</b> a 6 to 12 month plan, biggest fixes first.</p>
+    <p class="rank">Top 8</p>
+   </div>
+   <div class="panel-art art-journey" aria-hidden="true"><ol><li><i>◎</i><b>Discover</b></li><li><i>✓</i><b>Decide</b></li><li><i>⏱</i><b>Deliver</b></li><li><i>★</i><b>Delight</b></li></ol><span class="runner"></span></div>
+  </article></div>
 </section>
 
-<section class="band" id="work">
- <h2>Work experience</h2>
- <article class="job main-job">
-  <div><h3>Spectrum Engineering Tech</h3><p class="meta">Sales &amp; Marketing Executive, Greater Noida<br>Apr 2025 to May 2026</p>
-  <p>I took deals from first contact to signing, including L1/L2/L3 tenders, and stayed on the follow-ups.</p></div>
-  <div class="deal"><svg viewBox="0 0 640 150" role="img" aria-label="How a deal moved: referral, proposal, tender, signed">
-   <path class="ln" d="M70 60H570"/><circle class="dot" cx="70" cy="60" r="9"/>
-   <g class="st"><circle cx="70" cy="60" r="46"/><circle cx="230" cy="60" r="46"/><circle cx="400" cy="60" r="46"/></g><circle class="k" cx="570" cy="60" r="50"/>
-   <path class="k" d="M44 42h36a8 8 0 0 1 8 8v12a8 8 0 0 1-8 8H62l-10 9v-9h-8a8 8 0 0 1-8-8V50a8 8 0 0 1 8-8z"/><path class="u" d="M94 54h4a7 7 0 0 1 7 7v13a7 7 0 0 1-7 7v7l-8-7H76"/>
-   <path class="k" d="M210 32h28l14 14v42h-42z"/><path class="w" d="M217 56h26v4h-26zM217 65h26v4h-26zM217 74h17v4h-17z"/>
-   <path class="k" d="M374 88h34v7h-34z"/><path class="k" d="m384 48 17-17 21 21-17 17zM404 62l7-7 24 24-7 7z"/>
-   <path class="sun" d="M548 30h32l12 12v48h-44z"/><path class="u" d="M555 74c6-9 9-9 10-2s5 4 8-2 6-1 9 0"/><path class="u" d="m556 50 7 7 14-14"/>
-   <g class="lb"><text x="70" y="138">Referral</text><text x="230" y="138">Proposal</text><text x="400" y="138">Tender</text><text x="570" y="138">Signed</text></g></svg>
-  <dl><div><dt>₹20L+</dt><dd>in sales</dd></div><div><dt>4</dt><dd>new accounts</dd></div><div><dt>25%</dt><dd>revenue growth</dd></div><div><dt>30%</dt><dd>better retention</dd></div></dl></div>
- </article>
- <div class="two">
-  <article class="job pic"><svg viewBox="0 0 560 150" aria-hidden="true"><path class="tint" d="M0 0h560v150H0z"/><rect class="k" x="34" y="22" width="74" height="150" rx="13"/><rect class="hot" x="41" y="34" width="60" height="140" rx="5"/><path class="w" d="M57 62c8 26 16 34 32 37l5-12-12-6-5 5c-5-3-8-8-9-13l6-4-4-13z"/><path class="u" d="M122 56q14 20 0 42M138 44q24 32 0 66"/><use href="#man" class="k" x="176" y="84" width="30" height="66"/><use href="#man" class="k" x="213" y="88" width="30" height="66"/><use href="#man" class="k" x="250" y="92" width="30" height="66"/><use href="#man" class="k" x="287" y="84" width="30" height="66"/><use href="#man" class="k" x="324" y="88" width="30" height="66"/><use href="#man" class="k" x="361" y="92" width="30" height="66"/><use href="#man" class="k" x="398" y="84" width="30" height="66"/><use href="#man" class="k" x="435" y="88" width="30" height="66"/><use href="#man" class="k" x="472" y="92" width="30" height="66"/><use href="#man" class="k" x="509" y="84" width="30" height="66"/></svg><h3>Orikam</h3><p class="meta">HR intern, Gurugram<br>Jun to Jul 2023</p><p>Hired <b>10+ people</b> for the sales team, from job descriptions to final selection, over <b>100+ calls</b>.</p></article>
-  <article class="job pic"><svg viewBox="0 0 560 150" aria-hidden="true"><path class="sun" d="M0 0h560v150H0z"/><path class="u" d="M0 4q280 48 560 0"/><path class="hot" d="M20 10h26l-13 23z"/><path class="w" d="M68 16h26l-13 23z"/><path class="k" d="M116 21h26l-13 23z"/><path class="hot" d="M164 25h26l-13 23z"/><path class="w" d="M212 27h26l-13 23z"/><path class="k" d="M260 28h26l-13 23z"/><path class="hot" d="M308 28h26l-13 23z"/><path class="w" d="M356 26h26l-13 23z"/><path class="k" d="M404 23h26l-13 23z"/><path class="hot" d="M452 18h26l-13 23z"/><path class="w" d="M500 12h26l-13 23z"/><path class="k" d="M150 122h260v28H150z"/><path class="hot" d="M246 84h68l-8 40h-52z"/><path class="u" d="M280 84V68"/><circle class="k" cx="280" cy="63" r="6"/><g><rect class="k" x="40" y="132" width="86" height="14" rx="3"/><rect class="hot" x="48" y="118" width="74" height="14" rx="3"/><rect class="w" x="42" y="104" width="78" height="14" rx="3"/><rect class="k" x="52" y="90" width="66" height="14" rx="3"/><rect class="hot" x="438" y="132" width="86" height="14" rx="3"/><rect class="k" x="446" y="118" width="70" height="14" rx="3"/><rect class="w" x="440" y="104" width="78" height="14" rx="3"/></g></svg><h3>Chief Minister’s Office</h3><p class="meta">Event Manager, intern, New Delhi<br>Sep to Nov 2022</p><p>Worked with <b>4 NGOs</b> on <b>₹1L+</b> of education funding and book donations. Handled event promotion, staff and volunteers.</p></article>
+<!-- PROJECTS -->
+<section class="projects" id="projects" aria-labelledby="proj-title">
+ <h2 id="proj-title" class="sec-h split-in">Projects<span class="dot">.</span></h2>
+<section class="holo" id="holo" aria-labelledby="holo-title">
+ <div class="holo-stage">
+  <canvas class="holo-cv" aria-hidden="true"></canvas>
+  <div class="holo-copy">
+   <p class="holo-kicker"><i aria-hidden="true"></i>Holo-scan · live</p>
+   <h3 class="holo-h" id="holo-title">North India plan <em>for Comet</em></h3>
+   <ol class="holo-steps" aria-hidden="true"><li class="on"><i></i><b>01</b>Product</li><li><i></i><b>02</b>Plan</li></ol>
+   <div class="holo-states"><div class="hs on" data-state="0"><h3>The gap is in the North.</h3><p>Only 4 of Comet’s 13 stores are in the North, which has about 35% of India’s footwear market.</p></div><div class="hs" data-state="1"><h3>Win it at full price.</h3><p>My plan takes North revenue from ~₹15 Cr to ~₹42 Cr a year in 18 months without cutting the price (my estimates).</p></div></div>
+   <div class="holo-cta"><button type="button" class="btn solid plan-btn" data-view="gtm">See the 8 slides</button><button type="button" class="btn ghost" data-view="maps">Enterprise maps</button></div>
+  </div>
+  <div class="holo-frame" aria-hidden="true">
+   <i class="hf tl"></i><i class="hf tr"></i><i class="hf bl"></i><i class="hf br"></i>
+   <span class="hh hh-tl">Scan · <b data-hh="mode">X Lows</b></span><span class="hh hh-tr">Particles <b data-hh="n">4,200</b></span>
+   <span class="hh hh-bl">Sync <b data-hh="sync">000%</b></span><span class="hh hh-br">Frame <b data-hh="frame">01</b> / 02</span>
+   <p class="hc hc-a on" data-state="0"><small>Series B, 2026</small><b>₹100 Cr for stores</b></p>
+   <p class="hc hc-b on" data-state="0"><small>The real question</small><b>Can ₹4,299 win the North?</b></p>
+   <p class="hc hc-a" data-state="1"><small>North run-rate, month 18</small><b>~₹15 Cr → ~₹42 Cr</b></p>
+   <p class="hc hc-b" data-state="1"><small>Made in Dec 2026</small><b>8 slides, 2 maps</b></p>
+  </div>
  </div>
 </section>
+ <div class="panels"><article class="panel p-lime">
+   <div class="panel-copy">
+    <p class="kicker">D2C BRAND · MARKETING HEAD &amp; PHOTOGRAPHY HEAD</p>
+    <h3>Retro Adda</h3>
+    <p>We sold RC cars and toys through Meta ads and stalls. I picked products, shot the photos and ran the ads.</p>
+    <div class="stats"><div><b data-count="2" data-pre="₹" data-post="L+">₹2L+</b><small>revenue in 3 months</small></div><div><b data-count="30" data-post="%">30%</b><small>margin</small></div><div><b data-count="20" data-pre="−" data-post="%">−20%</b><small>acquisition cost</small></div></div>
+   </div>
+   <div class="panel-art art-photos"><figure class="ph ph-main"><img src="assets/rc-rock-crawler.jpg" alt="Blue RC rock crawler I photographed for Retro Adda" loading="lazy"></figure><figure class="ph ph-side"><img src="assets/toy-bumper-cars.jpg" alt="Red and blue toy bumper cars I photographed for Retro Adda" loading="lazy"><figcaption>shot &amp; styled by me ✦</figcaption></figure></div>
+  </article></div>
+ <div class="res-wrap"><article class="win reveal"><span class="win-em" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-5M12 17V6M17 17V9M4 4v16"/></svg></span><b>50+</b><p>Market research project</p><small>Surveyed 50+ people across 3 industry segments, sized the market and planned a multi-channel campaign. Dec 2023 to Feb 2024.</small></article></div>
+</section>
 
-<section class="band" id="odc">
- <h2>One Day Challenges</h2>
- <p class="sub">Real company briefs, solved as a team in one day.</p>
- <div class="two">
-  <article class="odc red">
-   <div class="odc-art"><img src="assets/nivia-india-jersey.jpg" alt="Nivia India football jersey, blue with orange shoulders" width="730" height="763" loading="lazy"></div>
-   <div class="odc-copy"><p class="rank">Top 8</p><h3>Nivia</h3><p><b>Brief:</b> launch the new India football jersey.</p><p><b>We made:</b> the go-to-market strategy for the launch.</p><small>Product image: Nivia</small></div>
-  </article>
-  <article class="odc yellow">
-   <div class="odc-art"><svg class="room" viewBox="0 0 300 320" preserveAspectRatio="xMidYMax slice" role="img" aria-label="A living room with a sofa, a lamp and a delivery box">
-    <path class="k" d="M0 262h300v58H0z"/><path class="u" d="M92 0v62"/><path class="k" d="M58 96a34 34 0 0 1 68 0z"/><path class="glow" d="M58 96h68l34 166H24z"/>
-    <rect class="k" x="182" y="66" width="78" height="60" rx="3"/><rect class="w" x="189" y="73" width="64" height="46"/><path class="hot" d="m189 119 22-28 14 16 10-10 18 22z"/>
-    <path class="k" d="M60 262h10v18H60zM230 262h10v18h-10z"/><rect class="hot" x="44" y="156" width="212" height="86" rx="22"/><rect class="tint" x="62" y="204" width="176" height="36" rx="10"/><path class="u" d="M150 204v36"/><rect class="hot" x="26" y="186" width="42" height="80" rx="17"/><rect class="hot" x="232" y="186" width="42" height="80" rx="17"/><path class="hot" d="M50 238h200v28H50z"/><path class="k" d="M50 238h200v3H50z"/><rect class="w" x="80" y="170" width="38" height="38" rx="7" transform="rotate(-10 99 189)"/>
-    <path fill="#c98a4b" d="M172 252h78v54h-78z"/><path fill="#e0a566" d="M172 252h78l-8-12h-62z"/><path class="w" d="M204 240h14v66h-14z"/></svg></div>
-   <div class="odc-copy"><p class="rank">Top 8</p><h3>Pepperfry</h3><p><b>Brief:</b> find where the buying experience falls behind other furniture stores in Delhi NCR.</p><p><b>We made:</b> a 6 to 12 month plan covering discovery to delivery, biggest fixes first.</p></div>
-  </article>
+<!-- COLLEGE -->
+<section class="wins" id="college" aria-labelledby="col-title">
+ <h2 id="col-title" class="sec-h split-in">College<span class="dot">.</span></h2>
+ <p class="sec-p">Bachelor of Management Studies, Keshav Mahavidyalaya, University of Delhi. 2021 to 2024.</p>
+ <div class="win-grid three"><article class="win reveal"><span class="win-em" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l8 4V6L7 10zM18 9a4 4 0 0 1 0 6M8 14l1 5h2"/></svg></span><em class="win-k" aria-hidden="true">Participants</em><b>250+</b><p>Mark-e-Pedia</p><small>Marketing cell, team mentor. Participants from 40+ schools.</small></article><article class="win reveal"><span class="win-em" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 17h6M10 20h4M12 3a6 6 0 0 0-3.5 10.9V17h7v-3.1A6 6 0 0 0 12 3z"/></svg></span><em class="win-k" aria-hidden="true">Participants</em><b>100+</b><p>Inceptum</p><small>E-Cell, team mentor. Participants across 3 events.</small></article><article class="win reveal"><span class="win-em" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 9a3 3 0 1 1 4 2.8c-.8.4-1 .9-1 1.7M12 17v.1M12 3a9 9 0 1 1 0 18 9 9 0 0 1 0-18z"/></svg></span><em class="win-k" aria-hidden="true">Participants</em><b>60+</b><p>Sarvagya</p><small>Quizzing cell, PR head. Participants in 20+ teams.</small></article></div>
+</section>
+
+<!-- EVERYTHING ELSE: each tile opens one panel -->
+<section class="more" id="more" aria-labelledby="more-title">
+ <h2 id="more-title" class="sec-h split-in">Everything else<span class="dot">.</span></h2>
+ <p class="sec-p">Tap one to open it.</p>
+ <div class="tiles"><button type="button" aria-expanded="false" aria-controls="m-comp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4h8v4a4 4 0 0 1-8 0zM8 6H5v1.5A3.5 3.5 0 0 0 8.5 11M16 6h3v1.5a3.5 3.5 0 0 1-3.5 3.5M12 12v4M9 20h6M10 16h4v4h-4z"/></svg><span>Competitions</span></button><button type="button" aria-expanded="false" aria-controls="m-photo"><img src="assets/waterfall.jpg" alt="" loading="lazy"><span>Photography</span></button><button type="button" aria-expanded="false" aria-controls="m-sport"><img src="assets/sport-court.jpg" alt="" loading="lazy"><span>Sport</span></button><button type="button" aria-expanded="false" aria-controls="m-skill"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h16M7 17v-5M12 17V6M17 17V9M4 4v16"/></svg><span>Skills and education</span></button><button type="button" aria-expanded="false" aria-controls="m-bring"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/></svg><span>What I’d bring to Comet</span></button></div>
+ <div class="xp wins" id="m-comp" hidden><div class="win-grid">
+  <article class="win reveal"><span class="win-em" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h8v4a4 4 0 0 1-8 0zM8 6H5v1.5A3.5 3.5 0 0 0 8.5 11M16 6h3v1.5a3.5 3.5 0 0 1-3.5 3.5M12 12v4M9 20h6M10 16h4v4h-4z"/></svg></span><em class="win-k" aria-hidden="true">Unlocked · 01</em><b>3rd</b><p>INVICTA Case Competition</p><small>SSCBS · of 25+ teams</small></article>
+  <article class="win reveal"><span class="win-em" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h8v4a4 4 0 0 1-8 0zM8 6H5v1.5A3.5 3.5 0 0 0 8.5 11M16 6h3v1.5a3.5 3.5 0 0 1-3.5 3.5M12 12v4M9 20h6M10 16h4v4h-4z"/></svg></span><em class="win-k" aria-hidden="true">Unlocked · 02</em><b>4th</b><p>MY Campaign · IRIS</p><small>IIM Indore</small></article>
+  <article class="win reveal"><span class="win-em" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 4h8v4a4 4 0 0 1-8 0zM8 6H5v1.5A3.5 3.5 0 0 0 8.5 11M16 6h3v1.5a3.5 3.5 0 0 1-3.5 3.5M12 12v4M9 20h6M10 16h4v4h-4z"/></svg></span><em class="win-k" aria-hidden="true">Unlocked · 03</em><b>Top 4</b><p>International Case Competition</p><small>Global corporate cases</small></article>
+  <article class="win reveal"><span class="win-em" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 3l2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6L3.3 9.3l6.1-.7z"/></svg></span><em class="win-k" aria-hidden="true">Unlocked · 04</em><b>40%</b><p>Merit scholarship</p><small>Masters’ Union · 2026</small></article>
+ </div></div>
+ <div class="xp sport" id="m-photo" hidden><div class="sport-grid ph4"><figure class="sp-card reveal"><i class="sp-hud" aria-hidden="true"></i><img src="assets/coffee-beans.jpg" alt="Coffee beans spilling from a paper cup on satin" loading="lazy"></figure><figure class="sp-card reveal"><i class="sp-hud" aria-hidden="true"></i><img src="assets/coffee-hands.jpg" alt="A hand holding coffee beans on satin" loading="lazy"></figure><figure class="sp-card reveal"><i class="sp-hud" aria-hidden="true"></i><img src="assets/waterfall.jpg" alt="A waterfall over golden rocks into a clear pool" loading="lazy"></figure><figure class="sp-card reveal"><i class="sp-hud" aria-hidden="true"></i><img src="assets/toy-bumper-cars.jpg" alt="Red and blue toy bumper cars" loading="lazy"></figure></div></div>
+ <div class="xp sport" id="m-sport" hidden><div class="sport-grid">
+  <figure class="sp-card reveal" data-tag="RUN"><i class="sp-hud" aria-hidden="true"></i><span class="sp-read" aria-hidden="true">Dist <b>5 km</b> · Finisher</span><img src="assets/sport-marathon.jpg" alt="Me with my finisher medal and race bib at the Sekhon Indian Air Force Marathon" loading="lazy"><figcaption><span>Sekhon Indian Air Force Marathon</span><small>5K finisher 🏅</small></figcaption></figure>
+  <figure class="sp-card reveal" data-tag="LIFT"><i class="sp-hud" aria-hidden="true"></i><span class="sp-read" aria-hidden="true">Mode <b>Strength</b></span><img src="assets/sport-gym.jpg" alt="A mirror selfie of me on a bench in the gym" loading="lazy"><figcaption><span>Strength training</span><small>In the gym</small></figcaption></figure>
+  <figure class="sp-card wide reveal" data-tag="PLAY"><i class="sp-hud" aria-hidden="true"></i><span class="sp-read" aria-hidden="true">Squad <b>06</b></span><img src="assets/sport-court.jpg" alt="Me with five friends on the court after a night game" loading="lazy"><figcaption><span>Court nights with friends</span><small>Six of us on court</small></figcaption></figure>
+  <figure class="sp-card reveal" data-tag="AIM"><i class="sp-hud" aria-hidden="true"></i><span class="sp-read" aria-hidden="true">Range <b>10 m</b></span><img src="assets/sport-shooting.jpg" alt="Me aiming an air rifle on an indoor 10 metre range" loading="lazy"><figcaption><span>10m air rifle</span><small>Game Fame Shooting Academy</small></figcaption></figure>
+ </div></div>
+ <div class="xp" id="m-skill" hidden><div class="sk"><div><h3>Tools</h3><p>Advanced Excel, Power BI, PowerPoint, Canva, basic Photoshop, GenAI tools</p></div><div><h3>Marketing and sales</h3><p>Consumer research, market sizing, Meta ads, social content, B2B sales, tenders, events</p></div><div><h3>Education</h3><p>PGP Sports Management, Masters’ Union, 2026 to now, on a 40% merit scholarship<br>Kendriya Vidyalaya, Class 12, 85%</p></div><div><h3>Certificates</h3><p>Digital Marketing Basics (Coursera)<br>Advanced Excel (Udemy)</p></div></div></div>
+ <div class="xp" id="m-bring" hidden><section class="for-one8" id="for-comet" aria-label="What I’d bring to Comet">
+ 
+ <div class="f8-marquee" aria-hidden="true"><div class="mq-track"><span>Launch it like a drop</span><i>/</i><span class="o">Creatives in-house</span><i>/</i><span>Ads that pay back</span><i>/</i><span class="o">Stores that launch</span><i>/</i><span>Fans in person</span><i>/</i></div></div>
+ <div class="f8-wrap">
+  <ol class="f8-list">
+   <li data-preview="drop" style="--c:#ffa57f"><em class="f8-n">01</em><span class="f8-meta">Product launches · from the Nivia brief</span><b>Launch it like a drop</b><small>Plan the go-to-market before launch day: who it’s for, where they hear first, why they buy now.</small><strong>Work<i>02 · Nivia</i></strong></li>
+   <li data-preview="photo" style="--c:#ffe68c"><em class="f8-n">02</em><span class="f8-meta">Content · from Retro Adda</span><b>Creatives made in‑house</b><small>Shoot product, style the frame and cut it for every channel, fast.</small><strong>Work<i>01 · Retro Adda</i></strong></li>
+   <li data-preview="ads" style="--c:#ffd85c"><em class="f8-n">03</em><span class="f8-meta">Performance · from Retro Adda</span><b>Ads that pay back</b><small>Segment the audience, A/B test the creative, keep what lowers the cost.</small><strong>Work<i>01 · Retro Adda</i></strong></li>
+   <li data-preview="journey" style="--c:#ffd536"><em class="f8-n">04</em><span class="f8-meta">Retail &amp; CX · from the Pepperfry brief</span><b>Stores that launch like drops</b><small>Benchmark every touchpoint, from first look in the store to the doorstep, and fix the biggest gaps first.</small><strong>Work<i>03 · Pepperfry</i></strong></li>
+   <li data-preview="team" style="--c:#ffc0a9"><em class="f8-n">05</em><span class="f8-meta">Community · from the CM’s Office and Cyber Hub</span><b>Show up where fans are</b><small>Pop-ups, events and partners that bring people to the brand in person.</small><strong>Log<i>04 · CM’s Office</i></strong></li>
+  </ol>
+  <div class="f8-preview" aria-hidden="true">
+   <div class="pv pv-drop"><div class="drop-shoe"><svg viewBox="0 0 300 150"><use href="#shoe"/></svg><i class="drop-shadow"></i></div><span class="sticker">NEW DROP</span><span class="drop-timer">DROP 01 · <b>02:14:09</b></span></div>
+   <div class="pv pv-photo"><img src="assets/coffee-beans.jpg" alt="" loading="lazy"><span class="rec">● REC</span></div>
+   <div class="pv pv-ads"><div class="ab"><span>A</span><span class="win">B ✓</span></div><p>A/B<small>keep the cheaper winner</small></p></div>
+   <div class="pv pv-journey"><span>Discover</span><span>Decide</span><span>Deliver</span><span>Delight</span></div>
+   <div class="pv pv-team"><img src="assets/retro-adda-team.jpg" alt="" loading="lazy"></div>
+   <div class="pv-tag"><b class="pv-num">01</b><span>/ 05</span><em class="pv-title">Launch it like a drop</em></div>
+   <i class="pv-bar"></i>
+  </div>
  </div>
+</section></div>
 </section>
 
-<section class="band" id="projects">
- <h2>Projects</h2>
- <article class="proj" id="comet-plan">
-  <button type="button" class="shot" data-view="gtm" aria-label="Open the North India plan, 8 slides"><img src="assets/plan/slide-01.jpg" alt="Cover slide of my North India plan for Comet" width="1600" height="900" loading="lazy"></button>
-  <div><h3>North India plan for Comet</h3>
-   <p>Only 4 of Comet’s 13 stores are in the North. I worked out how to grow North revenue without cutting the price.</p>
-   <div class="bars"><p><span>Today</span><i style="--w:36%">₹15 Cr</i></p><p><span>Month 18</span><i class="big" style="--w:100%">₹42 Cr</i></p></div>
-   <p class="fine">Yearly North revenue. Both figures are my estimates.</p>
-   <div class="row"><button type="button" class="btn hot" data-view="gtm">See the 8 slides</button><button type="button" class="btn line" data-view="maps">Enterprise maps</button></div></div>
- </article>
- <article class="proj flip">
-  <div class="pics"><img src="assets/rc-rock-crawler.jpg" alt="Blue RC rock crawler, photographed for Retro Adda" width="1040" height="694" loading="lazy"><img src="assets/retro-adda-team.jpg" alt="The Retro Adda team at our stall in Cyber Hub, Gurugram" width="1800" height="1350" loading="lazy"><span>product photo by me, and our Cyber Hub stall</span></div>
-  <div><h3>Retro Adda</h3><p class="meta">Marketing Head and Photography Head, Delhi NCR</p>
-   <p>We sold RC cars and toys through Meta ads and stalls. I picked products, shot the photos and ran the ads.</p>
-   <dl><div><dt>₹2L+</dt><dd>revenue in 3 months</dd></div><div><dt>30%</dt><dd>margin</dd></div><div><dt>20%</dt><dd>lower cost per customer</dd></div></dl></div>
- </article>
- <article class="job slim"><div><h3>Market research project</h3><svg class="crowd" viewBox="0 0 500 104" role="img" aria-label="Fifty people"><use href="#man" class="c1" x="0" y="0" width="16" height="42"/><use href="#man" class="c2" x="20" y="0" width="16" height="42"/><use href="#man" class="c1" x="40" y="0" width="16" height="42"/><use href="#man" class="c2" x="60" y="0" width="16" height="42"/><use href="#man" class="c1" x="80" y="0" width="16" height="42"/><use href="#man" class="c2" x="100" y="0" width="16" height="42"/><use href="#man" class="c1" x="120" y="0" width="16" height="42"/><use href="#man" class="c2" x="140" y="0" width="16" height="42"/><use href="#man" class="c1" x="160" y="0" width="16" height="42"/><use href="#man" class="c2" x="180" y="0" width="16" height="42"/><use href="#man" class="c1" x="200" y="0" width="16" height="42"/><use href="#man" class="c2" x="220" y="0" width="16" height="42"/><use href="#man" class="c1" x="240" y="0" width="16" height="42"/><use href="#man" class="c2" x="260" y="0" width="16" height="42"/><use href="#man" class="c1" x="280" y="0" width="16" height="42"/><use href="#man" class="c2" x="300" y="0" width="16" height="42"/><use href="#man" class="c1" x="320" y="0" width="16" height="42"/><use href="#man" class="c2" x="340" y="0" width="16" height="42"/><use href="#man" class="c1" x="360" y="0" width="16" height="42"/><use href="#man" class="c2" x="380" y="0" width="16" height="42"/><use href="#man" class="c1" x="400" y="0" width="16" height="42"/><use href="#man" class="c2" x="420" y="0" width="16" height="42"/><use href="#man" class="c1" x="440" y="0" width="16" height="42"/><use href="#man" class="c2" x="460" y="0" width="16" height="42"/><use href="#man" class="c1" x="480" y="0" width="16" height="42"/><use href="#man" class="c2" x="0" y="54" width="16" height="42"/><use href="#man" class="c1" x="20" y="54" width="16" height="42"/><use href="#man" class="c2" x="40" y="54" width="16" height="42"/><use href="#man" class="c1" x="60" y="54" width="16" height="42"/><use href="#man" class="c2" x="80" y="54" width="16" height="42"/><use href="#man" class="c1" x="100" y="54" width="16" height="42"/><use href="#man" class="c2" x="120" y="54" width="16" height="42"/><use href="#man" class="c1" x="140" y="54" width="16" height="42"/><use href="#man" class="c2" x="160" y="54" width="16" height="42"/><use href="#man" class="c1" x="180" y="54" width="16" height="42"/><use href="#man" class="c2" x="200" y="54" width="16" height="42"/><use href="#man" class="c1" x="220" y="54" width="16" height="42"/><use href="#man" class="c2" x="240" y="54" width="16" height="42"/><use href="#man" class="c1" x="260" y="54" width="16" height="42"/><use href="#man" class="c2" x="280" y="54" width="16" height="42"/><use href="#man" class="c1" x="300" y="54" width="16" height="42"/><use href="#man" class="c2" x="320" y="54" width="16" height="42"/><use href="#man" class="c1" x="340" y="54" width="16" height="42"/><use href="#man" class="c2" x="360" y="54" width="16" height="42"/><use href="#man" class="c1" x="380" y="54" width="16" height="42"/><use href="#man" class="c2" x="400" y="54" width="16" height="42"/><use href="#man" class="c1" x="420" y="54" width="16" height="42"/><use href="#man" class="c2" x="440" y="54" width="16" height="42"/><use href="#man" class="c1" x="460" y="54" width="16" height="42"/><use href="#man" class="c2" x="480" y="54" width="16" height="42"/></svg></div><p>Surveyed <b>50+ people</b> across 3 industry segments, sized the market and planned a multi-channel campaign. <span class="meta">Dec 2023 to Feb 2024</span></p></article>
-</section>
-
-<section class="band ug" id="college">
- <div class="ug-head"><h2>College</h2><p>Bachelor of Management Studies, Keshav Mahavidyalaya, University of Delhi. 2021 to 2024.</p></div>
- <ul class="soc">
-  <li><svg viewBox="0 0 160 116" aria-hidden="true"><path class="hot" d="M30 44h30l54-30v86L60 70H30a13 13 0 0 1 0-26z"/><path class="k" d="M42 70h22l6 36H50z"/><path class="k" d="M108 8h12v98h-12z"/><path class="u" d="M134 40q12 17 0 34M148 28q22 29 0 58"/></svg><b>250+</b><div><h3>Mark-e-Pedia</h3><p>Marketing cell, team mentor. Participants from 40+ schools.</p></div></li>
-  <li><svg viewBox="0 0 160 116" aria-hidden="true"><path class="u" d="M80 2v10M30 20l8 8M130 20l-8 8M16 62h11M133 62h11"/><path class="hot" d="M80 20a36 36 0 0 0-20 66v8h40v-8a36 36 0 0 0-20-66z"/><path class="u" d="M70 94V64l-8-8h36l-8 8v30"/><rect class="k" x="62" y="94" width="36" height="8" rx="3"/><rect class="k" x="66" y="105" width="28" height="8" rx="4"/></svg><b>100+</b><div><h3>Inceptum</h3><p>E-Cell, team mentor. Participants across 3 events.</p></div></li>
-  <li><svg viewBox="0 0 160 116" aria-hidden="true"><rect class="k" x="22" y="90" width="116" height="22" rx="8"/><path class="hot" d="M42 90a38 38 0 0 1 76 0z"/><path class="w" d="M56 80a24 24 0 0 1 18-17" style="fill:none;stroke:#fff;stroke-width:5;stroke-linecap:round"/><path class="u" d="M80 40V24M44 50 34 38M116 50l10-12"/><text class="q" x="80" y="18">?</text></svg><b>60+</b><div><h3>Sarvagya</h3><p>Quizzing cell, PR head. Participants in 20+ teams.</p></div></li>
- </ul>
-</section>
-
-<section class="band" id="more">
- <h2>Everything else</h2>
- <p class="sub">Tap one to open it.</p>
- <div class="tiles">
-  <button type="button" aria-expanded="false" aria-controls="m-comp"><svg class="t-hot" viewBox="0 0 240 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path class="u" d="M88 34H66c0 26 12 36 28 38M152 34h22c0 26-12 36-28 38"/><path class="k" d="M86 22h68v26c0 30-14 44-34 44S86 78 86 48z"/><path class="k" d="M114 88h12v16h-12zM96 104h48v14H96z"/><path class="sun" d="m120 34 6 12 14 2-10 9 2 14-12-7-12 7 2-14-10-9 14-2z"/></svg><span>Competitions</span></button>
-  <button type="button" aria-expanded="false" aria-controls="m-photo"><img src="assets/coffee-beans.jpg" alt="" loading="lazy"><span>Photography</span></button>
-  <button type="button" aria-expanded="false" aria-controls="m-sport"><img src="assets/sport-court.jpg" alt="" loading="lazy"><span>Sport</span></button>
-  <button type="button" aria-expanded="false" aria-controls="m-skill"><svg class="t-sun" viewBox="0 0 240 170" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect class="k" x="58" y="18" width="124" height="82" rx="8"/><rect class="w" x="65" y="25" width="110" height="68" rx="3"/><path class="k" d="M44 102h152l-8 12H52z"/><path class="hot" d="M74 66h12v20H74zM91 54h12v32H91zM108 42h12v44h-12z"/><circle class="tint" cx="148" cy="60" r="19"/><path class="k" d="M148 60V41a19 19 0 0 1 19 19z"/></svg><span>Skills and education</span></button>
+<!-- CONTACT -->
+<section class="contact" id="contact" aria-labelledby="contact-title">
+ <svg class="ring" viewBox="0 0 600 600" aria-hidden="true"><defs><path id="ringPath" d="M300 300m-250 0a250 250 0 1 1 500 0a250 250 0 1 1-500 0"/></defs><text><textPath href="#ringPath">MOHIT YADAV · MARKETING · SALES · SPORTS BUSINESS · MADE FOR COMET · MOHIT YADAV · MARKETING · SALES · SPORTS BUSINESS · MADE FOR COMET ·</textPath></text></svg>
+ <h2 id="contact-title" class="reveal">Let’s talk</h2>
+ <a class="big-cta" href="mailto:mohit.yadav2027@mastersunion.org?subject=Comet%20%C3%97%20Mohit%20Yadav">Get in touch</a>
+ <div class="contact-row">
+  <span class="email">mohit.yadav2027@mastersunion.org</span><button type="button" class="copy" data-copy="mohit.yadav2027@mastersunion.org">Copy email</button>
  </div>
- <div class="panel" id="m-comp" hidden><ul class="soc">
-  <li><b>3rd</b><div><h3>INVICTA Case Competition</h3><p>SSCBS, out of 25+ teams</p></div></li>
-  <li><b>4th</b><div><h3>MY Campaign, IRIS</h3><p>IIM Indore, product marketing campaign</p></div></li>
-  <li><b>Top 4</b><div><h3>International Case Competition</h3><p>Strategy for global corporate cases</p></div></li></ul></div>
- <div class="panel pics4 three" id="m-photo" hidden>
-  <figure><img src="assets/coffee-beans.jpg" alt="Coffee beans spilling from a paper cup on satin" loading="lazy"></figure>
-  <figure><img src="assets/coffee-hands.jpg" alt="A hand holding coffee beans on satin" loading="lazy"></figure>
-  <figure><img src="assets/toy-bumper-cars.jpg" alt="Red and blue toy bumper cars" loading="lazy"></figure>
-  <figure class="tall"><img src="assets/waterfall.jpg" alt="A waterfall over golden rocks into a clear pool" loading="lazy"></figure></div>
- <div class="panel pics4" id="m-sport" hidden>
-  <figure><img src="assets/sport-marathon.jpg" alt="Me with my finisher medal and race bib" loading="lazy"><figcaption>5K, Sekhon Indian Air Force Marathon</figcaption></figure>
-  <figure><img src="assets/sport-shooting.jpg" alt="Me aiming an air rifle on an indoor range" loading="lazy"><figcaption>10m air rifle</figcaption></figure>
-  <figure><img src="assets/sport-court.jpg" alt="Me with five friends on court at night" loading="lazy"><figcaption>Night games with friends</figcaption></figure>
-  <figure><img src="assets/sport-gym.jpg" alt="Mirror selfie on a bench in the gym" loading="lazy"><figcaption>Gym</figcaption></figure></div>
- <div class="panel cols" id="m-skill" hidden>
-  <div><h3>Tools</h3><p>Advanced Excel, Power BI, PowerPoint, Canva, basic Photoshop, GenAI tools</p></div>
-  <div><h3>Marketing and sales</h3><p>Consumer research, market sizing, Meta ads, social content, B2B sales, tenders, events</p></div>
-  <div><h3>Education</h3><p>PGP Sports Management, Masters’ Union, 2026 to now, on a 40% merit scholarship<br>Kendriya Vidyalaya, Class 12, 85%</p></div>
-  <div><h3>Certificates</h3><p>Digital Marketing Basics (Coursera)<br>Advanced Excel (Udemy)</p></div></div>
-</section>
-
-<section class="contact" id="contact">
- <h2>Let’s talk</h2>
- <svg class="plane" viewBox="0 0 340 180" aria-hidden="true"><path class="trail" d="M4 160C60 176 120 160 112 128S62 112 80 142s80 20 122-24"/><path class="w" d="M326 14 160 76l54 24z"/><path class="tint" d="M326 14 214 100l8 50z"/><path class="w" d="m326 14-84 98 54 28z"/></svg>
- <div><p class="mail"><a href="mailto:mohit.yadav2027@mastersunion.org?subject=Comet%20%C3%97%20Mohit%20Yadav">mohit.yadav2027@mastersunion.org</a></p>
- <p><a href="tel:+918368843543">+91 83688 43543</a></p>
- <div class="row"><button type="button" class="btn dark" data-copy="mohit.yadav2027@mastersunion.org">Copy email</button><button type="button" class="btn dark" data-view="resume">Resume</button><a class="btn dark" href="https://www.linkedin.com/in/mohit-yadav-214620227" target="_blank" rel="noopener noreferrer">LinkedIn</a></div></div>
+ <p class="contact-links"><a href="tel:+918368843543">+91 83688 43543</a><a href="https://www.linkedin.com/in/mohit-yadav-214620227" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a><a href="#resume" data-view="resume">Resume</a></p>
+ <p class="copy-status" role="status" aria-live="polite"></p>
 </section>
 </main>
-<footer>© 2026 Mohit Yadav, Gurugram. An independent job application, not affiliated with or endorsed by Comet.</footer>
 
+<footer class="foot"><span>© 2026 Mohit Yadav · Gurugram, India</span><span>An independent job application, not affiliated with or endorsed by Comet.</span><a href="#top">Back to top ↑</a></footer>
 <dialog id="viewer" aria-label="Viewer">
- <div class="v-bar"><b id="v-title"></b><span id="v-count" aria-live="polite"></span><a class="btn small" id="v-pdf">Download PDF</a><button type="button" class="btn small" id="v-close">Close</button></div>
+ <div class="v-bar"><b id="v-title"></b><span id="v-count" aria-live="polite"></span><a class="v-btn" id="v-pdf">Download PDF</a><button type="button" class="v-btn" id="v-close">Close</button></div>
  <div class="v-body" id="v-body" tabindex="0"><img id="v-img" alt=""></div>
- <div class="v-nav"><button type="button" class="btn line" id="v-prev">Previous</button><button type="button" class="btn line" id="v-next">Next</button></div>
- <p class="fine" id="v-note"></p>
+ <div class="v-nav"><button type="button" class="v-btn" id="v-prev">Previous</button><button type="button" class="v-btn" id="v-next">Next</button></div>
+ <p id="v-note"></p>
 </dialog>
-<script src="site.js"></script>
+<script src="comet.js"></script><script src="future.js" defer></script><script src="holo.js" defer></script><script src="hud.js" defer></script><script src="glow.js" defer></script><script src="pins.js" defer></script><script src="short.js" defer></script>
 </body></html>
