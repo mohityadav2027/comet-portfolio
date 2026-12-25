@@ -49,7 +49,7 @@ const runScene=()=>{if(!scene||!wrap)return;if(!pinQ.matches){sceneReset();retur
  fades.forEach(el=>el.style.opacity=a>0?1-cl(a*2.4):'');
  scene.classList.toggle('closing',a>.02);if(a>.02)wrap.classList.remove('show');
  scene.classList.toggle('opened',p>.55);
- const show=(els,side)=>els.forEach((el,i)=>{const b=cl((p-.4-i*.08)/.22),e=ease(b);el.style.opacity=b;el.style.transform=`translate(${side*(1-e)*70}px,${(1-e)*26}px)`+(el.classList.contains('polaroid')?` rotate(${(1-e)*-14}deg)`:'');});
+ const show=(els,side)=>els.forEach((el,i)=>{const b=cl((p-.4-i*.08)/.22),e=ease(b);el.style.opacity=b;el.style.transform=`translate(${side*(1-e)*36}px,${(1-e)*26}px)`+(el.classList.contains('polaroid')?` rotate(${(1-e)*-14}deg)`:'');});
  show(abL,1);show(abR,-1);};
 // "About" in the nav lands where the story is fully open
 document.querySelectorAll('a[href="#about"]').forEach(l=>l.addEventListener('click',e=>{if(!pinQ.matches||!scene)return;e.preventDefault();

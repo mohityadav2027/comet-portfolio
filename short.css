@@ -22,7 +22,13 @@
 .work>.sec-h,.odc>.sec-h,.odc>.sec-p,.projects>.sec-h{margin-inline:max(28px,calc((100% - 1320px)/2))}
 .nav nav a{white-space:nowrap}
 section[id]{scroll-margin-top:64px}
-@media(min-width:901px) and (prefers-reduced-motion:no-preference){.scene{height:175vh}}
+@media(min-width:901px) and (prefers-reduced-motion:no-preference){.scene{height:175vh}.stage{top:0;height:max(540px,100svh)}.about-side{width:min(430px,calc(50% - var(--cw,500px)/2 - 116px))}}
+/* First screen on laptops: name, photo and intro are sized from the window height, so nothing is cut off or overlaps */
+@media(min-width:901px){.hero{--fs:clamp(64px,min(11.6vw,21svh),200px);--ph:calc((max(540px,100svh) - 106px - .9*var(--fs))/.87);--pw:min(37vw,620px,calc(var(--ph)*.8258))}
+.made-for{top:80px}.hero-name{top:106px;font-size:var(--fs)}.portrait-wrap{width:var(--pw)}
+.hero-intro{bottom:32px;width:min(470px,calc(50vw - .58*var(--pw) - 40px))}.pitch{font-size:clamp(16px,min(1.5vw,3svh),24px);margin-bottom:16px}.hero-ctas{gap:10px}.hero-ctas .btn{padding:11px 18px;font-size:15px;white-space:nowrap}
+.portrait-wrap.show~.hero-intro{opacity:0}}
+@media(max-width:900px){.ph-tags .ok{display:none!important}}@media(min-width:601px) and (max-width:900px){.ph-tags{top:11%}}
 .work{padding-top:80px}.panel-copy:before{display:none}.panel{min-height:0;padding-top:46px;padding-bottom:46px}
 .p-deal{padding:40px max(28px,calc((100% - 1320px)/2)) 128px}.panel-copy h3+p,.duo .panel h3+p{margin-top:12px}.panel .panel-copy h3+p:not(.kicker):not(.lede){margin-top:14px}.p-deal h3{font-size:clamp(38px,4.4vw,66px)}
 .exp{padding-top:26px;padding-bottom:34px}.exp-list li{padding:18px 24px}
